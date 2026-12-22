@@ -1,0 +1,11 @@
+firmware/vattenhange/Config.h
+web/node_modules/
+web/.vercel/
+web/.env*
+.env
+.env.*
+.vercel/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

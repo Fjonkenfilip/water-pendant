@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vattenhänget</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/stats.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Vattenhänget</h1>
+    <form id="access">
+      <label for="key">Läsnyckel</label>
+      <div class="controls">
+        <input id="key" type="password" required>
+        <button>Visa statistik</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="stats" hidden aria-label="Vattenstatistik">
+      <dl>
+        <div><dt>I dag</dt><dd id="today"></dd></div>
+        <div><dt>Senaste 7 dagarna</dt><dd id="total"></dd></div>
+      </dl>
+      <ol id="days" aria-label="Liter per dag"></ol>
+      <p id="undated" hidden></p>
+    </section>
+  </main>
+</body>
+</html>
