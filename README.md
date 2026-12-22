@@ -1,5 +1,7 @@
 # Water Pendant
 
+*AI-assisted writing of README for clear communication, verified by yours truly*
+
 **A wearable water tracker built around the ESP32-S3, from physical input to cloud statistics.**
 
 Water Pendant explores a simple interaction for recording water intake throughout the day. Press one button to log one liter, or hold the second button to undo the latest entry. The firmware saves each event in flash before attempting to synchronize it over Wi-Fi. A web dashboard displays daily totals and a seven-day history.
